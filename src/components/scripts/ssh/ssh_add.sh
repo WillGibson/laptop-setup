@@ -26,8 +26,8 @@ if [ "$(find ~/.ssh/id_rsa.pub -mtime +$days -type f)" != "" ]; then
 fi
 
 # Add default key
-grepResult="$(ssh-add -l)";
-if [ "$grepResult" == "The agent has no identities." ]; then
-    echo "Adding default SSH key..."
-    ssh-add
-fi
+#grepResult="$(ssh-add -l)";
+#if [ "$grepResult" == "The agent has no identities." ]; then
+#    echo "Adding default SSH key..."
+#    ssh-add
+#fi

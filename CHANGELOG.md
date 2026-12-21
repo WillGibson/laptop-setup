@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.
 ## [2.3.0] - ???
 ### Changed
 - Re-enable mouse clicks in Claude Code
+- Stop auto adding the default SSH key
 
 ## [2.3.0] - 2026-10-09
 ### Added
