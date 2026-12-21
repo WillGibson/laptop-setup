@@ -16,9 +16,6 @@ ensure_claude_code_is_installed() {
 {
     "model": "opus[1m]",
     "disableRemoteControl": true,
-    "env": {
-        "CLAUDE_CODE_DISABLE_MOUSE_CLICKS": "1"
-    },
     "permissions": {
         "disableBypassPermissionsMode": "disable",
         "deny": [
